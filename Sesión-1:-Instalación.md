@@ -6,16 +6,16 @@ The challenges from session 1 can be found inside the corresponding folder: sess
 
 ### Challenge 1
 
-Add video
+[Video 1](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge1.mp4)
 
 ### Challenge 2
 
-Add video
+[Video 2](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge2.mp4)
 
 ### Challenge 3
 
-Add video
+[Video 3](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge3.mp4)
 
 ### Challenge 4
 
-Add video 
+[Video 4](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge4.mp4)
