@@ -6,16 +6,16 @@ The challenges from session 1 can be found inside the corresponding folder: sess
 
 ### Challenge 1
 
-[Video 1](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge1.mp4)
+![Video 1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session1/challenge1.gif)
 
 ### Challenge 2
 
-[Video 2](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge2.mp4)
+![Video 2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session1/challenge2.gif)
 
 ### Challenge 3
 
-[Video 3](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge3.mp4)
+![Video 3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session1/challenge3.gif)
 
 ### Challenge 4
 
-[Video 4](https://github.com/javizqh-urjc-practices/Mec-wiki/blob/main/videos/session1/challenge4.mp4)
+![Video 4](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session1/challenge4.gif)
