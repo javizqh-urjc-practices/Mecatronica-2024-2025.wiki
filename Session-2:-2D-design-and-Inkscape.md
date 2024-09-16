@@ -35,7 +35,7 @@ For a rectangle the attributes needed are:
 <rect width="200" height="100" x="10" y="10" fill="blue" />
 ```
 
-Add image
+![Example 1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex1.png)
 
 ### Rectangle with rounded corners
 
@@ -47,7 +47,7 @@ For a rectangle with rounded corners the attributes needed are the same as the r
 <rect width="200" height="100" x="10" y="10" rx="20" fill="blue" />
 ```
 
-Add image
+![Example 2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex2.png)
 
 ### Circle
 
@@ -68,7 +68,7 @@ For a circle the attributes needed are:
 <circle cx="50" cy="50" r="45" fill="yellow" />
 ```
 
-Add image
+![Example 3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex3.png)
 
 ### Ellipse
 
@@ -90,7 +90,7 @@ For a ellipse the attributes needed are:
 <ellipse rx="100" ry="50" cx="120" cy="80" fill="orange"/>
 ```
 
-Add image
+![Example 4](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex4.png)
 
 ### Line
 
@@ -112,7 +112,7 @@ For a line the attributes needed are:
 <line x1="0" y1="0" x2="300" y2="200" stroke="red" />
 ```
 
-Add image
+![Example 5](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex5.png)
 
 ### Polygon
 
@@ -132,7 +132,7 @@ For a polygon the attributes needed are:
 <polygon points="10,10 100,10 50,150" fill="blue" stroke="red" />
 ```
 
-Add image
+![Example 6](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex6.png)
 
 ### Polyline
 
@@ -153,7 +153,7 @@ For a polyline the attributes needed are:
      fill="none" stroke="green"/>
 ```
 
-Add image
+![Example 7](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex7.png)
 
 ### Text
 
@@ -173,7 +173,7 @@ For a rectangle the attributes needed are:
   <text x="50" y="100" fill="green">¡SVG a tope!</text>
 ```
 
-Add image
+![Example 8](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex8.png)
 
 ### Multiple objects
 
@@ -189,7 +189,7 @@ Add multiple ones inside the svg tag like the following:
     <circle cx="170" cy="100" r="10"  fill="red" />
 ```
 
-Add images
+![Example 9](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session2/Ex9.png)
 
 ### Animations
 
