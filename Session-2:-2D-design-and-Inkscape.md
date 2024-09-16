@@ -26,7 +26,7 @@ The xml tag is:
 For a rectangle the attributes needed are:
 
 *  width: Width of the rectangle in px
-*  heihgt: Height of the rectangle in px
+*  height: Height of the rectangle in px
 *  x: Position in the x axis of the top left corner of the rectangle in px
 *  y: Position in the y axis of the top left corner of the rectangle in px
 *  fill: Color of the interior of the shape
@@ -49,3 +49,23 @@ For a rectangle with rounded corners the attributes needed are the same as the r
 
 Add image
 
+### Circle
+
+The xml tag is:
+
+```svg
+<circle/>
+```
+
+For a circle the attributes needed are:
+
+*  r: Radius of the circle in px
+*  cx: Position in the x axis of the center of the circle in px
+*  cy: Position in the y axis of the center of the circle in px
+*  fill: Color of the interior of the shape
+
+```svg
+<circle cx="50" cy="50" r="45" fill="yellow" />
+```
+
+Add image
