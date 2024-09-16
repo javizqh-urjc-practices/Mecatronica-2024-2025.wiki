@@ -4,7 +4,48 @@ I'm viewing the SVG in visual with the [SVG Preview](https://marketplace.visuals
 
 ## Examples
 
+In the svg tag at the beggining and end of the file there are some attributes needed:
+
+*  xmlns: Url used as the xml namespace
+*  width: Width of the svg in px
+*  heihgt: Height of the svg in px
+
+```svg
+<svg width="300" height="130" xmlns="http://www.w3.org/2000/svg">
+</svg>
+```
+
 ### Rectangle
+
+The xml tag is:
+
+```svg
+<rect/>
+```
+
+For a rectangle the attributes needed are:
+
+*  width: Width of the rectangle in px
+*  heihgt: Height of the rectangle in px
+*  x: Position in the x axis of the top left corner of the rectangle in px
+*  y: Position in the y axis of the top left corner of the rectangle in px
+*  fill: Color of the interior of the shape
+
+```svg
+<rect width="200" height="100" x="10" y="10" fill="blue" />
+```
+
+Add image
+
+### Rectangle with rounded corners
+
+For a rectangle with rounded corners the attributes needed are the same as the rectangle adding the next one:
+
+*  rx: Corner rounding radius
+
+```svg
+<rect width="200" height="100" x="10" y="10" rx="20" fill="blue" />
+```
 
 Add image
 
