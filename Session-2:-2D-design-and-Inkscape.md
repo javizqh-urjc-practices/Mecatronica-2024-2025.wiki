@@ -78,7 +78,7 @@ The xml tag is:
 <ellipse/>
 ```
 
-For a circle the attributes needed are:
+For a ellipse the attributes needed are:
 
 *  rx: Radius of the horizontal part of the ellipse in px
 *  ry: Radius of the vertical part of the ellipse in px
@@ -88,6 +88,48 @@ For a circle the attributes needed are:
 
 ```svg
 <ellipse rx="100" ry="50" cx="120" cy="80" fill="orange"/>
+```
+
+Add image
+
+### Line
+
+The xml tag is:
+
+```svg
+<line/>
+```
+
+For a line the attributes needed are:
+
+*  x1: Position in the x axis of the starting point of the line in px
+*  y1: Position in the y axis of the starting point of the line in px
+*  x2: Position in the x axis of the ending point of the line in px
+*  y2: Position in the y axis of the ending point of the line in px
+*  stroke: Color of the stroke
+
+```svg
+<line x1="0" y1="0" x2="300" y2="200" stroke="red" />
+```
+
+Add image
+
+### Polygon
+
+The xml tag is:
+
+```svg
+<polygon/>
+```
+
+For a polygon the attributes needed are:
+
+*  points: Array of points of the polygon following the standard of `x1,y1 x2,y2`
+*  fill: Color of the interior of the shape
+*  stroke: Color of the stroke
+
+```svg
+<polygon points="10,10 100,10 50,150" fill="blue" stroke="red" />
 ```
 
 Add image
