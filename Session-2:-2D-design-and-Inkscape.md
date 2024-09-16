@@ -223,3 +223,14 @@ For an animation the attributes needed are:
 ```
 
 ![Example 10](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session2/Ex10gif.gif)
+
+## Inkscape
+
+The version I'm using is the 1.3.2 from flathub
+
+### Creating a rectangle in Inkscape
+
+Here are 2 examples, the first one in the default SVG and another one in plain SVG:
+
+* ![Default SVG](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session2/Inkscape%20ex/rectangle.svg)
+* ![Plain SVG](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session2/Inkscape%20ex/rectangle2.svg)
