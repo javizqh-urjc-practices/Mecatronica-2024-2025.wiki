@@ -222,4 +222,4 @@ For an animation the attributes needed are:
   </circle>
 ```
 
-Add gif
+![Example 10](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/videos/session2/Ex10.gif)
