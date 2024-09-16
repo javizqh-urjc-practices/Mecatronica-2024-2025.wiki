@@ -69,3 +69,25 @@ For a circle the attributes needed are:
 ```
 
 Add image
+
+### Ellipse
+
+The xml tag is:
+
+```svg
+<ellipse/>
+```
+
+For a circle the attributes needed are:
+
+*  rx: Radius of the horizontal part of the ellipse in px
+*  ry: Radius of the vertical part of the ellipse in px
+*  cx: Position in the x axis of the center of the ellipse in px
+*  cy: Position in the y axis of the center of the ellipse in px
+*  fill: Color of the interior of the shape
+
+```svg
+<ellipse rx="100" ry="50" cx="120" cy="80" fill="orange"/>
+```
+
+Add image
