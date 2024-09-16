@@ -133,3 +133,93 @@ For a polygon the attributes needed are:
 ```
 
 Add image
+
+### Polyline
+
+The xml tag is:
+
+```svg
+<polyline/>
+```
+
+For a polyline the attributes needed are:
+
+*  points: Array of lines of the polyline following the standard of `x1start,y1start x1end,y1end`
+*  fill: Color of the interior of the shape
+*  stroke: Color of the stroke
+
+```svg
+   <polyline points="0,0 50,150 100,75 150,50 200,140 250,140" 
+     fill="none" stroke="green"/>
+```
+
+Add image
+
+### Text
+
+The xml tag is:
+
+```svg
+<text/>
+```
+
+For a rectangle the attributes needed are:
+
+*  x: Position in the x axis of the top left corner of the text in px
+*  y: Position in the y axis of the top left corner of the text in px
+*  fill: Color of the interior of the text
+
+```svg
+  <text x="50" y="100" fill="green">¡SVG a tope!</text>
+```
+
+Add image
+
+### Multiple objects
+
+Add multiple ones inside the svg tag like the following: 
+
+```svg
+    <!-- Rectángulo y texto -->
+    <text x="10" y="50" fill="white">Rectangulo</text>
+    <rect x="10" y="100" width="40" height="20" fill="green" />
+
+    <!-- Circulo y texto -->
+    <text x="150" y="50" fill="white">Circulo</text>  
+    <circle cx="170" cy="100" r="10"  fill="red" />
+```
+
+Add images
+
+### Animations
+
+The xml tag is:
+
+```svg
+<animate/>
+```
+
+The animation tag must be called inside a shape, text or another tag.
+
+For an animation the attributes needed are:
+
+*  attributeName: Attribute name to animate
+*  begin: Start of the animation, in seconds
+*  dur: Duration of the animations, in seconds
+*  from: Starting value for the attribute specified in attributeName
+*  to: End value for the attribute specified in attributeName
+*  repeatCount: Number of iterations before stop of animations, can be **'indefinite'**
+
+```svg
+  <circle cx="50" cy="50" r="5" fill="red" >
+    <animate
+      attributeName="cx"
+      begin="0s"
+      dur="2s"
+      from="50"
+      to="200"
+      repeatCount="indefinite" />
+  </circle>
+```
+
+Add gif
