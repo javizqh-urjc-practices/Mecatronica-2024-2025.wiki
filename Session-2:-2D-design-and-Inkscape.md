@@ -234,13 +234,3 @@ Here are 2 examples, the first one in the default SVG and another one in plain S
 
 * ![Default SVG](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session2/Inkscape%20ex/rectangle.svg)
 * ![Plain SVG](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session2/Inkscape%20ex/rectangle2.svg)
-
-### Challenges
-
-#### Creating a robot
-
-#### Creating a squared chain
-
-#### Creating a hollow rounded chain
-
-#### Creating objects
