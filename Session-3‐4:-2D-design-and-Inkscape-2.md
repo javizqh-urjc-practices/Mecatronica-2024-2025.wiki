@@ -62,5 +62,7 @@ Result:
 
 ## Kinematic chain
 
+![Challenge 11](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session3/challenges/11.svg)
+
 ## Treading from Peper
 
