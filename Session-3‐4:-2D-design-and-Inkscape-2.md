@@ -66,3 +66,4 @@ Result:
 
 ## Treading from Peper
 
+![Challenge 12](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session3/challenges/12.svg)
