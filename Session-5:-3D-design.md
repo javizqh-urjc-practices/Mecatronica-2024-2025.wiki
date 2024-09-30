@@ -1,1 +1,1 @@
-A
+We are using the 1.0 RC 2 of FreeCad
