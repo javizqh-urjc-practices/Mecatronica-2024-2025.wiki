@@ -4,7 +4,7 @@ We are using the 1.0 RC 2 of FreeCad
 
 I had UI problems with the 1.0 Release Candidate 2 so I had to downgrade to the latest stable version.
 
-## Challenges
+## Challenges: Session 5
 
 ### Challenge 2
 
@@ -22,3 +22,4 @@ Image:
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session4/ch3.FCStd).
 
+## Challenges: Session 6
