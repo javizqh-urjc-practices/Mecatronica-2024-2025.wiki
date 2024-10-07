@@ -23,3 +23,5 @@ Image:
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session4/ch3.FCStd).
 
 ## Challenges: Session 6
+
+## Challenges: Session 7
