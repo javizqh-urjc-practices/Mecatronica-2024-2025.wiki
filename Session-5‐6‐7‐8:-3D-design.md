@@ -25,3 +25,5 @@ The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatroni
 ## Challenges: Session 6
 
 ## Challenges: Session 7
+
+## Challenges: Session 8
