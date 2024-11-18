@@ -81,3 +81,31 @@ PICTURE HERE
 ### Pixel with gravity: Pressing the button launches the pixel up and it falls thanks to gravity. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/PixelGravedad.ice) 
 
 PICTURE HERE
+
+## Examples from session 15
+
+In this session we were taught how to control signals and clocks. Here are some of the best examples of using this to modulate the brightness of some leds using PWM, control some motors and make some sound.
+
+### Example 1: PWM at 50Hz. 10% brightness. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM.ice)
+
+PICTURE HERE
+
+### Example 2: PWM at 50Hz. Led 0 has 10% brightness. Pressing the button increases it to 60%. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM2.ice)
+
+PICTURE HERE
+
+### Example 3: PWM at 50Hz. Leds with 8 intensities using a table. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM3.ice)
+
+PICTURE HERE
+
+### Example 4: Motor switching between 2 positions. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Servo.ice)
+
+PICTURE HERE
+
+### Example 5: Motor switching between 3 positions. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Servo2.ice)
+
+PICTURE HERE
+
+### Example 6: Play the DO-RE-MI-LA sequence using a button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Notas.ice)
+
+PICTURE HERE
