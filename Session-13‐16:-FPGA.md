@@ -76,11 +76,11 @@ Here are some cool examples that are a little more complex than the challenge ab
 
 ### Videogame 6: Pixel control using 2 buttons (Sw1 = Forward, Sw2 = Backwards). [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Videojuego6.ice) 
 
-PICTURE HERE
+![Example 1 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/ex1.png)
 
 ### Pixel with gravity: Pressing the button launches the pixel up and it falls thanks to gravity. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/PixelGravedad.ice) 
 
-PICTURE HERE
+![Example 2 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/ex2.png)
 
 ## Examples from session 15
 
