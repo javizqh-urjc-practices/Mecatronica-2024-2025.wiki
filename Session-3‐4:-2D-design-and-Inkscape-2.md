@@ -1,5 +1,7 @@
 # Challenges
 
+Here I did some of the challenges proposed in the 3 and 4 sessions. Some solutions have black text so if Github is in Dark mode you will not be able to see it properly.  
+
 ## Creating a robot
 
 Result: 
