@@ -4,4 +4,10 @@ The FPGA that we are using is the Alhambra II.
 
 PICTURE HERE
 
-After some tweaking I downloaded the appropriate board in IceStudio an used one of the examples to check if it worked. 
+After some tweaking I downloaded the appropriate board in IceStudio an used one of the examples to check if it worked.
+
+To finish this first session I downloaded the [ICM](https://pypi.org/project/icm/) tool (Icestudio Collection Manager) and use this to download all extra packages that we will use in IceStudio with the next command:
+```bash
+icm install iceWires iceIO iceGates iceMux iceCoders iceFF iceRegs Collection-Jedi
+```
+
