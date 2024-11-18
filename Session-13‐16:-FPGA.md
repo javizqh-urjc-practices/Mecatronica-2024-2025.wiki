@@ -2,7 +2,7 @@ In the first session we just installed IceStudio and check if the installation w
 
 The FPGA that we are using is the Alhambra II.
 
-![Alhambra II Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session13/ex.png)
+![Alhambra II Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session13/ex.jpg)
 
 After some tweaking I downloaded the appropriate board in IceStudio an used one of the examples to check if it worked.
 
