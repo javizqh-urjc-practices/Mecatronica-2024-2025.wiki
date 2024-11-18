@@ -88,27 +88,27 @@ In this session we were taught how to control signals and clocks. Here are some 
 
 ### Example 1: PWM at 50Hz. 10% brightness. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM.ice)
 
-PICTURE HERE
+![Example 1 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex1.png)
 
 ### Example 2: PWM at 50Hz. Led 0 has 10% brightness. Pressing the button increases it to 60%. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM2.ice)
 
-PICTURE HERE
+![Example 2 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex2.png)
 
 ### Example 3: PWM at 50Hz. Leds with 8 intensities using a table. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/PWM3.ice)
 
-PICTURE HERE
+![Example 3 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex3.png)
 
 ### Example 4: Motor switching between 2 positions. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Servo.ice)
 
-PICTURE HERE
+![Example 4 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex4.png)
 
 ### Example 5: Motor switching between 3 positions. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Servo2.ice)
 
-PICTURE HERE
+![Example 5 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex5.png)
 
 ### Example 6: Play the DO-RE-MI-LA sequence using a button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Notas.ice)
 
-PICTURE HERE
+![Example 6 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session15/ex6.png)
 
 ## Examples from session 16
 
