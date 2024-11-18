@@ -15,58 +15,70 @@ In the next session we started doing challenges to see how to develop in IceStud
 
 ## Challenges session 14
 
-### Reto 1: Encender un led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto1.ice) 
+### Challenge 1: Turn on one led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto1.ice) 
 
 PICTURE HERE
 
-### Reto 2: Encender dos led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2.ice) 
+### Challenge 2: Turn on two leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2.ice) 
 
 PICTURE HERE
 
-### Reto 2.1: Encender cuatro led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-1.ice) 
+### Challenge 2.1: Turn on four leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-1.ice) 
 
 PICTURE HERE
 
-### Reto 2.2: Encender ocho led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-2.ice) 
+### Challenge 2.2: Turn on eight leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-2.ice) 
 
 PICTURE HERE
 
-### Reto 3: Encender leds con etiquetas. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto3.ice) 
+### Challenge 3: Turn on leds with tags. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto3.ice) 
 
 PICTURE HERE
 
-### Reto 4: Encender led con un pulsador. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto4.ice) 
+### Challenge 4: Turn on leds with a button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto4.ice) 
 
 PICTURE HERE
 
-### Reto 5: Encender 2 leds con 2 pulsadores. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto5.ice) 
+### Challenge 5: Turn on 2 leds with 2 buttons. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto5.ice) 
 
 PICTURE HERE
 
-### Reto 6: Pulsador invertido. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto6.ice) 
+### Challenge 6: inverted button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto6.ice) 
 
 PICTURE HERE
 
-### Reto 7: Dos LEDs en oposición de fase. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto7.ice) 
+### Challenge 7: 2 leds in opposed states. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto7.ice) 
 
 PICTURE HERE
 
-### Reto 8: Dos leds y dos pulsadores en buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto8.ice) 
+### Challenge 8:2 leds and 2 buttons using buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto8.ice) 
 
 PICTURE HERE
 
-### Reto 9: Etiquetas y buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto9.ice) 
+### Challenge 9: Tags and buses [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto9.ice) 
 
 PICTURE HERE
 
-### Reto 10: Mostrando un número en los 8 LEDs. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto10.ice) 
+### Challenge 10: Showing a number in 8 leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto10.ice) 
 
 PICTURE HERE
 
-### Reto 11: Separando y juntando buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto11.ice) 
+### Challenge 11: Separating and joining buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto11.ice) 
 
 PICTURE HERE
 
-### Reto 12: Contador con Leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto12.ice) 
+### Challenge 12: Counter with leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto12.ice) 
+
+PICTURE HERE
+
+## More complex examples
+
+Here are some cool examples that are a little more complex than the challenge above
+
+### Videogame 6: Pixel control using 2 buttons (Sw1 = Forward, Sw2 = Backwards). [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Videojuego6.ice) 
+
+PICTURE HERE
+
+### Pixel with gravity: Pressing the button launches the pixel up and it falls thanks to gravity. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/PixelGravedad.ice) 
 
 PICTURE HERE
