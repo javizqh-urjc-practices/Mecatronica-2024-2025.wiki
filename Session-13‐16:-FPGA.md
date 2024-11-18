@@ -109,3 +109,19 @@ PICTURE HERE
 ### Example 6: Play the DO-RE-MI-LA sequence using a button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session15/Notas.ice)
 
 PICTURE HERE
+
+## Examples from session 16
+
+In this session we were taught use a Risc-V processor inside the FPGA. We are using the [FemtoRV](https://github.com/BrunoLevy/learn-fpga) created by [Bruno Levy](https://github.com/BrunoLevy). Here are some examples of how to use it.
+
+### Example 1: Counter with a Risc-V processor. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session16/RiscV1.ice)
+
+PICTURE HERE
+
+### Example 2: Counter with a Risc-V processor using a RiscV block. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session16/RiscV2.ice)
+
+PICTURE HERE
+
+### Example 3: Light leds with a Risc-V processor. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session16/BTNS-led.ice)
+
+PICTURE HERE
