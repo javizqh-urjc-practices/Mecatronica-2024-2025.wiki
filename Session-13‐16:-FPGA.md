@@ -11,9 +11,8 @@ To finish this first session I downloaded the [ICM](https://pypi.org/project/icm
 icm install iceWires iceIO iceGates iceMux iceCoders iceFF iceRegs Collection-Jedi
 ```
 
-In the next session we started doing challenges to see how to develop in IceStudio.
-
 ## Challenges session 14
+In the next session we started doing challenges to see how to develop in IceStudio.
 
 ### Challenge 1: Turn on one led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto1.ice) 
 
