@@ -11,3 +11,7 @@ To finish this first session I downloaded the [ICM](https://pypi.org/project/icm
 icm install iceWires iceIO iceGates iceMux iceCoders iceFF iceRegs Collection-Jedi
 ```
 
+In the next session we started doing challenges to see how to develop in IceStudio.
+
+## Challenges session 14
+
