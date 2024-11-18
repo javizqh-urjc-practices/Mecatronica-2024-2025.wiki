@@ -124,4 +124,4 @@ PICTURE HERE
 
 ### Example 3: Light leds with a Risc-V processor. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session16/BTNS-led.ice)
 
-PICTURE HERE
+![Example 3 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session16/ex1.png)
