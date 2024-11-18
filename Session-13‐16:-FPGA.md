@@ -15,3 +15,58 @@ In the next session we started doing challenges to see how to develop in IceStud
 
 ## Challenges session 14
 
+### Reto 1: Encender un led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto1.ice) 
+
+PICTURE HERE
+
+### Reto 2: Encender dos led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2.ice) 
+
+PICTURE HERE
+
+### Reto 2.1: Encender cuatro led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-1.ice) 
+
+PICTURE HERE
+
+### Reto 2.2: Encender ocho led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-2.ice) 
+
+PICTURE HERE
+
+### Reto 3: Encender leds con etiquetas. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto3.ice) 
+
+PICTURE HERE
+
+### Reto 4: Encender led con un pulsador. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto4.ice) 
+
+PICTURE HERE
+
+### Reto 5: Encender 2 leds con 2 pulsadores. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto5.ice) 
+
+PICTURE HERE
+
+### Reto 6: Pulsador invertido. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto6.ice) 
+
+PICTURE HERE
+
+### Reto 7: Dos LEDs en oposición de fase. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto7.ice) 
+
+PICTURE HERE
+
+### Reto 8: Dos leds y dos pulsadores en buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto8.ice) 
+
+PICTURE HERE
+
+### Reto 9: Etiquetas y buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto9.ice) 
+
+PICTURE HERE
+
+### Reto 10: Mostrando un número en los 8 LEDs. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto10.ice) 
+
+PICTURE HERE
+
+### Reto 11: Separando y juntando buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto11.ice) 
+
+PICTURE HERE
+
+### Reto 12: Contador con Leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto12.ice) 
+
+PICTURE HERE
