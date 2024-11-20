@@ -1,4 +1,4 @@
-We are using the 1.0 RC 2 of FreeCad
+To design in 3D we will be using the second release candidate of FreeCad in the from of an AppImage. Now you can no longer use this version because FreeCad has released the 1.0 version that can be found [here](https://www.freecad.org/downloads.php).
 
 ## Issues
 
