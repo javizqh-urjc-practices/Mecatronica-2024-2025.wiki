@@ -62,8 +62,12 @@ The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatroni
 
 ### Challenge 5: Create a basic pawn piece using a sketch.
 
+Here is the FreeCad sketch:
+
+![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.1.svg)
+
 Image:
 
-![ch5](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.png)
+![ch5](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.2.png)
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch5.FCStd).
