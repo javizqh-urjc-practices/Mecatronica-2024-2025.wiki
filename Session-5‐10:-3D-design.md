@@ -20,12 +20,50 @@ Image:
 
 ![ch3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session4/ch3.png)
 
-## Challenges: Session 6
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session4/ch3.FCStd).
+
+## Session 6
 
 In this session we continued to learn FreeCad but instead of using constructive geometry (Union and substraction) we used sketches.
 
 We imported sketches from Inkscape and also created ones from scratch in FreeCad. Here are some challenges:
 
-## Challenges: Session 7
+### Challenge 1: Create a 3D piece from an Inkscape sketch.
 
-## Challenges: Session 8
+Here is the inkscape sketch:
+
+![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/heart.svg)
+
+Image:
+
+![ch1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch1.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch1.FCStd).
+
+### Challenge 2: Create a 3D piece from an Inkscape sketch.
+
+Here is the FreeCad sketch:
+
+![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch2.2.svg)
+
+Image:
+
+![ch2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch2.1.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch2.FCStd).
+
+### Challenge 3: Create a "Mechano" piece using a sketch.
+
+Image:
+
+![ch3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch3.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch3.FCStd).
+
+### Challenge 5: Create a basic pawn piece using a sketch.
+
+Image:
+
+![ch5](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch5.FCStd).
