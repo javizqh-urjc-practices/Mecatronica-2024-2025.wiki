@@ -14,3 +14,13 @@ The first step will be doing the basic sketch for this problem:
 After checking our design with the included checker we find out that we are missing a flag. This flag will tell the design which line will carry power.
 
 ![Basic Sketch With Flag](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb2.png)
+
+With the checker passed we now can continue with the creation of our pcb. The next step is designing the real pcb.
+
+First we connect everything together:
+
+![Basic PCB](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb3.png)
+
+And then we run the cables, taking into account the different voltages to use different wire widths.
+
+![PCB](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb4.png)
