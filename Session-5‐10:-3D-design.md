@@ -4,7 +4,9 @@ I had UI problems with the 1.0 Release Candidate 2 so I had to downgrade to the 
 
 ## Session 5
 
-In this first session we learnt how to use FreeCad. Here are some of the basic challenges that we did:
+In this first session we learnt how to use FreeCad using constructive geometry (Union and substraction). Here are some of the basic challenges that we did:
+
+### Challenge 2: Rotation and translation
 
 Image:
 
@@ -12,27 +14,17 @@ Image:
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session4/ch2.FCStd).
 
-### Challenge 3
-
-Image:
-
-![ch3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session4/ch3.png)
-
-## Challenges: Session 5
-
-Image:
-
-![ch2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session4/ch2.png)
-
-The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session4/ch2.FCStd).
-
-### Challenge 3
+### Challenge 3: Design a "Mecano" piece using substraction. 
 
 Image:
 
 ![ch3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session4/ch3.png)
 
 ## Challenges: Session 6
+
+In this session we continued to learn FreeCad but instead of using constructive geometry (Union and substraction) we used sketches.
+
+We imported sketches from Inkscape and also created ones from scratch in FreeCad. Here are some challenges:
 
 ## Challenges: Session 7
 
