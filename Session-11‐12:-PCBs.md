@@ -8,8 +8,9 @@ This board will need to have 2 pins for each leds voltage and another one for gr
 
 The first step will be doing the basic sketch for this problem:
 
-![https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb1.png](Basic sketch)
+![Basic Sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb1.png)
+
 
 After checking our design with the included checker we find out that we are missing a flag. This flag will tell the design which line will carry power.
 
-![https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb2.png](Basic sketch)
+![Basic Sketch With Flag](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb2.png)
