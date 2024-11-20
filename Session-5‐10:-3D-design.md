@@ -64,7 +64,7 @@ The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatroni
 
 Here is the FreeCad sketch:
 
-![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.1.svg)
+![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.1.png)
 
 Image:
 
