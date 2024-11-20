@@ -24,3 +24,9 @@ First we connect everything together:
 And then we run the cables, taking into account the different voltages to use different wire widths.
 
 ![PCB](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb4.png)
+
+Lastly we can render our PCB in 3D after adding the parts we need from the vast lybrary that KiCad has.
+
+![PCB 3D](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session12/Pcb5.png)
+
+All the files from this project can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/tree/main/session12).
