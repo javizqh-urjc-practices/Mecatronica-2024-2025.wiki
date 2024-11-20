@@ -16,59 +16,59 @@ In the next session we started doing challenges to see how to develop in IceStud
 
 ### Challenge 1: Turn on one led. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto1.ice) 
 
-PICTURE HERE
+![Challenge 1 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex1.png)
 
 ### Challenge 2: Turn on two leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2.ice) 
 
-PICTURE HERE
+![Challenge 2 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex2.png)
 
 ### Challenge 2.1: Turn on four leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-1.ice) 
 
-PICTURE HERE
+![Challenge 2.1 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex2.1.png)
 
 ### Challenge 2.2: Turn on eight leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto2-2.ice) 
 
-PICTURE HERE
+![Challenge 2.2 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex2.2.png)
 
 ### Challenge 3: Turn on leds with tags. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto3.ice) 
 
-PICTURE HERE
+![Challenge 3 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex3.png)
 
 ### Challenge 4: Turn on leds with a button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto4.ice) 
 
-PICTURE HERE
+![Challenge 4 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex4.png)
 
 ### Challenge 5: Turn on 2 leds with 2 buttons. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto5.ice) 
 
-PICTURE HERE
+![Challenge 5 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex5.png)
 
 ### Challenge 6: inverted button. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto6.ice) 
 
-PICTURE HERE
+![Challenge 6 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex6.png)
 
 ### Challenge 7: 2 leds in opposed states. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto7.ice) 
 
-PICTURE HERE
+![Challenge 7 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex7.png)
 
-### Challenge 8:2 leds and 2 buttons using buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto8.ice) 
+### Challenge 8: 2 leds and 2 buttons using buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto8.ice) 
 
-PICTURE HERE
+![Challenge 8 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex8.png)
 
 ### Challenge 9: Tags and buses [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto9.ice) 
 
-PICTURE HERE
+![Challenge 9 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex9.png)
 
 ### Challenge 10: Showing a number in 8 leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto10.ice) 
 
-PICTURE HERE
+![Challenge 10 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex10.png)
 
 ### Challenge 11: Separating and joining buses. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto11.ice) 
 
-PICTURE HERE
+![Challenge 11 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex11.png)
 
 ### Challenge 12: Counter with leds. [Code here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session13/Reto12.ice) 
 
-PICTURE HERE
+![Challenge 12 Image](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session14/Ex12.png)
 
 ## More complex examples
 
