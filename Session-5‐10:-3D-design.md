@@ -71,3 +71,19 @@ Image:
 ![ch5](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch5.2.png)
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch5.FCStd).
+
+## Session 7
+
+In this session we learned how to create assemblies. Here are 2 examples in which we used assemblies to create different objects.
+
+### Challenge 1: Create "Mecano" pieces and combine them using bolts.
+
+Image:
+
+![ch1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session7/ch1.1.png)
+
+![ch2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session7/ch1.2.png)
+
+![ch3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session7/ch1.3.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session7/Mecano.FCStd).
