@@ -97,3 +97,13 @@ Images:
 ![ch2.2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session7/ch2.2.png)
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session7/MesaIkea.FCStd).
+
+## Session 8-11
+
+In this 4 sessions we focused on creating a gripper. I did not manage to create one successfully, but I will explain how I created the sketches.
+
+In the 8 session we focused more on designing a piece that can be used as a finger of the gripper, here are the images and the file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session8/WireIsNotClosed.FCStd).
+
+![im1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session8/Screenshot%20from%202024-10-14%2014-37-38.png)
+
+![im2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session8/Screenshot%20from%202024-10-14%2014-42-43.png)
