@@ -44,7 +44,7 @@ The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatroni
 
 Here is the FreeCad sketch:
 
-![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch2.2.svg)
+![sketch](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session5/ch2.2.png)
 
 Image:
 
@@ -52,7 +52,7 @@ Image:
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session5/ch2.FCStd).
 
-### Challenge 3: Create a "Mechano" piece using a sketch.
+### Challenge 3: Create a "Mecano" piece using a sketch.
 
 Image:
 
