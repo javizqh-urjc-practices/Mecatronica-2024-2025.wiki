@@ -98,12 +98,38 @@ Images:
 
 The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session7/MesaIkea.FCStd).
 
-## Session 8-11
+## Session 8-10
 
-In this 4 sessions we focused on creating a gripper. I did not manage to create one successfully, but I will explain how I created the sketches.
+In this 3 sessions we focused on creating a gripper. I did not manage to create one successfully, but I will explain how I created the sketches.
 
 In the 8 session we focused more on designing a piece that can be used as a finger of the gripper, here are the images and the file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session8/WireIsNotClosed.FCStd).
 
 ![im1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session8/Screenshot%20from%202024-10-14%2014-37-38.png)
 
 ![im2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session8/Screenshot%20from%202024-10-14%2014-42-43.png)
+
+In the 9 session we created some basics gripper sketches. Here are some of them:
+
+### Example 1
+
+Images:
+
+![im1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session9/ch1.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session9/PinzaSimétrica.FCStd).
+
+### Example 2
+
+Images:
+
+![im1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session9/ch2.png)
+
+The file can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session9/Wireframe.FCStd).
+
+Finally in the last session we mixed all of that together to create a gripper. Here is the resulting sketch and the files can be found [here](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/session10/Gripper.FCStd).
+
+![im1](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session10/ch1.1.png)
+
+![im2](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session10/ch1.2.png)
+
+![im3](https://github.com/javizqh-urjc-practices/Mecatronica-2024-2025/blob/main/img/session10/ch1.3.png)
